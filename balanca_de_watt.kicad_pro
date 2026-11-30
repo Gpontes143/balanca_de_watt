@@ -287,7 +287,12 @@
     },
     "net_colors": {},
     "netclass_assignments": {},
-    "netclass_patterns": []
+    "netclass_patterns": [
+      {
+        "netclass": "Default",
+        "pattern": "/12V_FUSE"
+      }
+    ]
   },
   "pcbnew": {
     "last_paths": {
@@ -430,7 +435,7 @@
         "uuid": "9db867cf-7500-4a71-8aef-7cd4260afffa"
       }
     ],
-    "used_designators": "#PWR1-3,J1,L1-2,U1-3,U5",
+    "used_designators": "#PWR1-3,A1-2,F1,J1,L1-2,U1-3,U5-6",
     "variants": []
   },
   "sheets": [
